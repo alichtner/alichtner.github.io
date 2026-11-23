@@ -34,3 +34,17 @@ A semi-scientific comparison of cinnamon roll recipes. Each roll is made from a 
 ![Baked](/public/img/2026/06/cinnamon-rolls-ambitous-baked.jpg)
 
 ![Frosted](/public/img/2026/06/cinnamon-rolls-ambitous-frosted.jpg)
+
+---
+
+### Roll #2 &mdash; Sally's Baking Addiction
+
+**Recipe:** [Sally's Baking Addiction &mdash; Easy Cinnamon Rolls (From Scratch)](https://sallysbakingaddiction.com/easy-cinnamon-rolls-from-scratch/)  
+**Notes:** Beginner-friendly recipe with only one rise, topped with cream cheese icing.
+
+| Taster | Score | Notes |
+|--------|------:|-------|
+| Aaron | 7.5 / 10 | |
+| Jamel | 6 / 10 | |
+| David | 7.5 / 10 | Soooo good, but liked the first ones better. The first batch was a bit more moist, fluffy, and sweet. |
+| Ellie | 7.5 / 10 | Soooo good, but liked the first ones better. The first batch was a bit more moist, fluffy, and sweet. |
