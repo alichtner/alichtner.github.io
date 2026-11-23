@@ -48,3 +48,9 @@ A semi-scientific comparison of cinnamon roll recipes. Each roll is made from a 
 | Jamel | 6 / 10 | |
 | David | 7.5 / 10 | Soooo good, but liked the first ones better. The first batch was a bit more moist, fluffy, and sweet. |
 | Ellie | 7.5 / 10 | Soooo good, but liked the first ones better. The first batch was a bit more moist, fluffy, and sweet. |
+
+![Proofing](/public/img/2026/08/cinnamon-rolls-sally-in-pan.jpg)
+
+![Baked](/public/img/2026/08/cinnamon-rolls-sally-baked.jpg)
+
+![Frosted](/public/img/2026/08/cinnamon-rolls-sally-frosted.jpg)
