@@ -1,7 +1,7 @@
 ---
 author: Aaron Lichtner
 comments: false
-date: 2026-10-26
+date: 2026-10-22
 layout: post
 title: "Backpacking the PCT / Trap and Thunder Mountain Lakes"
 tags: hiking backpacking
@@ -25,11 +25,11 @@ The hike began at Hope + Mig Lakes, a hike I've done many times and like a lot. 
 ![](/public/img/2026/10/pct-trap-lake-and-thunder-mountain-lakes/jade-start-of-hike.jpg)
 ![](/public/img/2026/10/pct-trap-lake-and-thunder-mountain-lakes/hope-lake.jpg)
 
-Once we got to Hope lake you hit the Pacific Crest Trail (PCT) and turn right to head down along the PCT. This was, mercifully, a much easier trail to follow. It meandered up over crests and ridges. There was a place I called "Sammy Pass" since it didn't seem to have a name on the map. We saw tons of mushrooms and beautiful mountain views. There were almost no other hikers out. All told we saw 5 people on the 24 hour trip. 
+Once we got to Hope lake you hit the Pacific Crest Trail (PCT) and turn right to head down along the PCT. This was, mercifully, a much easier trail to follow. It meandered up over crests and ridges. There was a place I called "Sammy Pass" since it didn't seem to have a name on the map. We saw tons of mushrooms and beautiful mountain views. There were almost no other hikers out. All told we saw five people on the 24-hour trip. 
 
 ![](/public/img/2026/10/pct-trap-lake-and-thunder-mountain-lakes/on-the-pct.jpg)
 
-Seven miles and 2800 ft of gain in we came across Trap lake and thank God, Jade had the idea that we should actually camp there for the night. So we walked down to the lake, dropped our packs and quickly hiked back out. We still had the goal of hitting Thunder Mountain Lakes. It was such a good thing that we actually dropped our bags off. Now, with only a water bottle, a jacket, and a headlamp, we made our way up around Trap lake, still following the PCT. Eventually we hit a junction and had to leave the trail. The new trail was very difficult to follow. It was rocky, meandering, overgrown and hard to find sometimes. I was definitely struggling, even with the lighter weight. There was still a good amount of light and the views were opening up. We could see quite far and the colors in the sky were fantastic. There were a number of scree fields to navigate that had cairns that helped out. We nearly turned back a few times, it still seemed like there was so far to go but finally we rounded a corner and saw down below "Thunder Mountain Lakes".  Neither of us felt any need to actually go down to them. We just laid on the rocks and watched the colors change. 
+Seven miles and 2800 ft of gain in we came across Trap lake and thank God Jade had the idea that we should actually camp there for the night. We walked down to the lake, dropped our packs and quickly hiked back out. We still had the goal of hitting Thunder Mountain Lakes. It was such a good thing that we actually dropped our bags off. Now, with only a water bottle, a jacket, and a headlamp, we made our way up around Trap lake, still following the PCT. Eventually we hit a junction and had to leave the trail. The new trail was very difficult to follow. It was rocky, meandering, overgrown and hard to find sometimes. I was definitely struggling, even with the lighter weight. There was still a good amount of light and the views were opening up. We could see quite far and the colors in the sky were fantastic. There were a number of scree fields to navigate that had cairns that helped out. We nearly turned back a few times, it still seemed like there was so far to go but finally we rounded a corner and saw down below "Thunder Mountain Lakes".  Neither of us felt any need to actually go down to them. We just laid on the rocks and watched the colors change. 
 
 ![](/public/img/2026/10/pct-trap-lake-and-thunder-mountain-lakes/trap-lake-from-the-pct.jpg)
 ![](/public/img/2026/10/pct-trap-lake-and-thunder-mountain-lakes/mountains-at-sunset.jpg)

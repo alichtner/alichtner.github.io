@@ -297,3 +297,42 @@ a.sidebar-nav-item:focus {
 .gridcell:hover img {
   animation: project-pulse 1.4s ease-in-out infinite;
 }
+
+
+/*
+ * Photo row – show a few images side by side in a post.
+ *
+ * Usage in markdown:
+ *   <div class="photo-row" markdown="1">
+ *   ![](/path/a.jpg)
+ *   ![](/path/b.jpg)
+ *   </div>
+ *
+ * Stacks into a single column on narrow screens.
+ */
+
+.photo-row,
+.photo-row > p {
+  display: flex;
+  gap: .5rem;
+  margin: 0 0 1rem;
+}
+
+.photo-row > p {
+  flex: 1 1 100%;
+  margin: 0;
+}
+
+.photo-row img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .photo-row,
+  .photo-row > p {
+    flex-direction: column;
+  }
+}

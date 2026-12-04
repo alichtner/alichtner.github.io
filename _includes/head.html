@@ -14,6 +14,31 @@
     {% endif %}
   </title>
 
+  <!-- Link preview / social sharing tags (Open Graph + Twitter Card) -->
+  {% if page.title == "Home" %}
+    {% assign share_title = site.title %}
+  {% else %}
+    {% assign share_title = page.title %}
+  {% endif %}
+  {% assign share_description = page.description | default: site.description %}
+  {% assign share_image = page.image | default: site.default_image %}
+
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ share_title }}">
+  <meta property="og:description" content="{{ share_description }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  {% if share_image %}
+  <meta property="og:image" content="{{ site.url }}{{ share_image }}">
+  {% endif %}
+
+  <meta name="twitter:card" content="{% if share_image %}summary_large_image{% else %}summary{% endif %}">
+  <meta name="twitter:title" content="{{ share_title }}">
+  <meta name="twitter:description" content="{{ share_description }}">
+  {% if share_image %}
+  <meta name="twitter:image" content="{{ site.url }}{{ share_image }}">
+  {% endif %}
+
   <!--Collect Tags-->
   {% if site.tags == "" %}
     {% include collecttags.html %}
