@@ -5,6 +5,7 @@ permalink: /transit-map/editor/
 ---
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css"/>
 <script src="/transit-map/data/stops.js"></script>
 <script src="/transit-map/data/lines.js"></script>
 <script src="/transit-map/data/locations.js"></script>
@@ -137,6 +138,8 @@ permalink: /transit-map/editor/
 <div id="map-editor"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
 <script>
 const LINE_COLORS = { '1': '#009AC7', '2': '#E31837' };
 const CAT_COLORS  = {
@@ -149,11 +152,9 @@ const CAT_EMOJI = {
   bar: '🍺', museum: '🏛️', library: '📚', shop: '🛍️', other: '📍',
 };
 
-const map = L.map('map-editor', { center: [47.60, -122.28], zoom: 11 });
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/">CARTO</a>',
-  subdomains: 'abcd', maxZoom: 19,
-}).addTo(map);
+const map = L.map('map-editor', { center: [47.60, -122.28], zoom: 11, maxZoom: 19 });
+// Basemap: OpenFreeMap (OpenStreetMap data, no API key). Attribution is added automatically.
+L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/positron' }).addTo(map);
 
 // Catmull-Rom spline helper
 function catmullRom(coords, n) {
