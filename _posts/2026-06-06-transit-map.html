@@ -19,6 +19,7 @@ tags: transit mapping light-rail
 <script src="/transit-map/data/lines.js"></script>
 <script src="/transit-map/data/locations.js"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.css"/>
 
 <style>
   /* Widen just this page — a bit beyond normal 45rem, but not full-width */
@@ -257,6 +258,8 @@ tags: transit mapping light-rail
 <div id="loc-table-empty" style="display:none;">No locations match the current filters.</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/maplibre-gl@5.24.2/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@maplibre/maplibre-gl-leaflet@0.1.4/leaflet-maplibre-gl.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Turf.js/6.5.0/turf.min.js"></script>
 <script>
 const CATEGORIES = {
@@ -282,12 +285,10 @@ let wtCache = {};
 let ringsVisible = false;
 let ringLayer = null;
 
-const map = L.map('transit-map', { center: [47.62, -122.27], zoom: 12 });
+const map = L.map('transit-map', { center: [47.62, -122.27], zoom: 12, maxZoom: 19 });
 
-L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> © <a href="https://carto.com/">CARTO</a>',
-  subdomains: 'abcd', maxZoom: 19,
-}).addTo(map);
+// Basemap: OpenFreeMap (OpenStreetMap data, no API key). Attribution is added automatically.
+L.maplibreGL({ style: 'https://tiles.openfreemap.org/styles/positron' }).addTo(map);
 
 function buildRings() {
   if (ringLayer) ringLayer.remove();
@@ -546,7 +547,7 @@ function buildCategoryUI() {
 document.querySelectorAll('input[name="walk"]').forEach(r => {
   r.addEventListener('change', e => {
     walkFilter = e.target.value;
-    document.querySelectorAll('.walk-btn').forEach(btn => {
+    document.querySelectorAll('.walk-group .walk-btn').forEach(btn => {
       btn.classList.toggle('selected', btn.querySelector('input').value === walkFilter);
     });
     updateAll();
