@@ -7,22 +7,43 @@ slug: resume
 title: Resume
 ---
 
-[Resume pdf form (Click Me!)](https://drive.google.com/file/d/1nK0ZmjR3Zkl-fhrqySEzkUb-ODttVXXi/view?usp=sharing)
+[Download resume (PDF)](/public/files/Aaron_Lichtner_Resume.pdf)
 
 # Data Science | Materials Engineering | Design
 
+Principal data scientist working on forecasting, inventory and replenishment for fresh food. I build the models, the simulators that test them, and the tools and infrastructure that order millions of pounds of produce a year. Ph.D. in Materials Science and Engineering.
+
+## Skills
+
+  * **Modeling:** demand forecasting, inventory and safety stock modeling, simulation, optimization, machine learning
+  * **Data and engineering:** python, SQL, dbt, semantic modeling, malloy, deployment infrastructure
+  * **AI tooling:** LLM-assisted development, building AI tools for team workflows
+
 ## Experience
 
-#### Principal Data Scientist | Shelf Engine | Seattle, WA | 2022 - Present
+#### Principal Data Scientist | Crisp (acquired Shelf Engine) | Seattle, WA | 2025 - Present
 
-  * Primary developer of multiple inventory including modeling inventory through simulations
+  * Turned our simulator into a self-serve tool the entire team uses to run experiments across many locations at once, with no custom code and an AI-assisted workflow to launch and monitor runs
+  * Designed and shipped a new model for safety stock (the buffer ordered beyond expected demand) that uses each item's shelf life and recent demand to balance waste against empty shelves
+  * Extended forecasting from stores to the distribution centers and vendors that supply them, building the workflow from scratch and taking it to production
+  * Added forecasting data to the company's shared reporting layer so analysts can answer questions on their own using AI agents
+  * Took on more data engineering and forecaster scaling work as company shrank, still managed an average of 700,000 annual forecasts for 7,500 locations
+
+#### Principal Data Scientist | Shelf Engine | Seattle, WA | 2022 - 2025
+
+  * Built four generations of simulation-based models that estimate how much product is on each store's shelf, RMSE fell 41% and bias dropped from +0.34 packs to 0
+  * Built a machine learning model that predicts stockouts when no inventory data is available
+  * Developed and built a cold-start modeling process to improve demand predictions of new items
+  * Used an optimization algorithm on top of our house-built inventory model to dynamically predict shelf lives of produce
+  * Created the company's first metrics for inventory model performance
+  * Developed a simulation suite of tools to allow for counterfactual analysis of our simulation system (i.e. what would have happened)
 
 #### Senior Data Scientist | Shelf Engine | Seattle, WA | 2021
 
-  * Technical lead for inventory and waste modeling
-  * Refactored forecasting pipeline code enabling account-level customization
-  * Built a stockout prediction model to estimate stockouts when no inventory data is available
-  * Took cold-start mapping from an entirely manual process to one that's totally automated
+  * Technical lead for inventory and waste modeling; built the first version of the company's inventory and waste modeling package
+  * Refactored the forecasting pipeline to allow account-level customization
+  * Built the framework for configuring, versioning, validating and combining forecasting models
+  * Developed a system that reallocates units between store locations to balance inventory positions
 
 #### Senior Data Scientist | Nordstrom | Seattle, WA | 2020
 
@@ -33,7 +54,7 @@ possible assortments from thousands of products
 
 #### Data Scientist II | Nordstrom | Seattle, WA | 2018 - 2019
 
-  * Technical lead data scientist for the team developing "Look" algorithms
+  * Technical lead data scientist for the team developing the fashionable outfit algorithm ("Look")
   * Developed tool to reduce carbon-cost from shipping by suggesting items from closer fulfillment centers
   * Designed and built algorithm to rank outfits for customers based on their style preference 
 
@@ -148,7 +169,7 @@ _California Polytechnic State University_
 ## Talks and Presentations
     
   * Seattle Building Intelligent Applications Meetup (September 2017) - Invited Talk
-  * Forschuzentrum Jülich (August 2014) - Invited Talk
+  * Forschungszentrum Jülich (August 2014) - Invited Talk
   * Saint-Gobain R&D (June 2014) - Invited Talk    
   * ICACC 2014 - Daytona Beach, FL    
   * MS&T 2013 - Montreal, QC    
